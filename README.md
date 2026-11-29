@@ -36,4 +36,5 @@ pip install pyautogui opencv-python pillow pydirectinput
 
 - Keep the game window visible and in the foreground while the script runs.
 - NEVER turn your monitor where the game is running off.
+- the pngs may not be found if you are in different resolution, you need to replace em with your own.
 - Use at your own risk. Automation tools may violate a game's terms of service and can result in a ban.
