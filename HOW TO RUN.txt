@@ -1,0 +1,13 @@
+>Download vs code
+https://code.visualstudio.com/download
+>download python extension
+press the four block icon on the left and type python
+
+>type this in terminal: 
+pip install pyautogui opencv-python pillow pydirectinput
+
+>after installing those packets press the start icon on the left
+>Run and Debug
+
+>python debuger
+>python file
